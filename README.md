@@ -32,10 +32,10 @@ Leaf Health Classification
 python classify.py --source segmented_leaves/ --weights mobilenetv2_best.pth
 
 Citation
+
 @article{YourName2025AgriFusionNet,
   title={AgriFusionNet: A Modular, Edge-Optimized Deep Learning Framework for UAV-Based Crop Monitoring},
   author={Hari Chandana Pichhika, Priyambada Subudhi, Raja Vara Prasad Yerra},
   journal={The Visual Computer},
   year={2025},
-  doi={10.xxxx/zenodo.xxxxx}
 }
